@@ -1,0 +1,10 @@
+bin/
+obj/
+.venv/
+weights/
+.env
+*.log
+.local/
+*.user
+__pycache__/
+appsettings.*.json

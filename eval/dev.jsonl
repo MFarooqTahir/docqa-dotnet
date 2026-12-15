@@ -1,0 +1,16 @@
+{"id":1,"question":"When can cyclists first access weekday lockers?","facts":["06:15"],"sections":["BIKE"],"abstain":false}
+{"id":2,"question":"How many meal vouchers does a night worker get each shift?","facts":["two"],"sections":["MEAL"],"abstain":false}
+{"id":3,"question":"What proof is needed to refund a train ticket?","facts":["stamped cancellation slip"],"sections":["TRAIN"],"abstain":false}
+{"id":4,"question":"What must I supply for a bus fare refund?","facts":["original boarding stub"],"sections":["BUS"],"abstain":false}
+{"id":5,"question":"What collar must guide dogs wear in the office?","facts":["no collar"],"sections":["PET"],"abstain":false}
+{"id":6,"question":"How long can I be absent before losing my shared desk booking?","facts":["35 minutes"],"sections":["DESK"],"abstain":false}
+{"id":7,"question":"How often can I extend a library book loan?","facts":["twice"],"sections":["BOOK"],"abstain":false}
+{"id":8,"question":"Can I renew a borrowed library map?","facts":["cannot be renewed"],"sections":["MAP"],"abstain":false}
+{"id":9,"question":"When does the fridge get cleaned on Fridays?","facts":["noon"],"sections":["FOOD"],"abstain":false}
+{"id":10,"question":"Who receives applications for study leave?","facts":["learning coordinator"],"sections":["LEAVE"],"abstain":false}
+{"id":11,"question":"What is the yearly bicycle repair allowance?","facts":["45 crowns"],"sections":["CYCLE"],"abstain":false}
+{"id":12,"question":"Where should visitors leave their badges when departing?","facts":["reception"],"sections":["GUEST"],"abstain":false}
+{"id":13,"question":"What is the refund limit for taxi rides?","facts":[],"sections":[],"abstain":true}
+{"id":14,"question":"Which brand of refrigerator is in the kitchen?","facts":[],"sections":[],"abstain":true}
+{"id":15,"question":"How much does an overdue library book cost per day?","facts":[],"sections":[],"abstain":true}
+{"id":16,"question":"Can visitors bring infants?","facts":[],"sections":[],"abstain":true}

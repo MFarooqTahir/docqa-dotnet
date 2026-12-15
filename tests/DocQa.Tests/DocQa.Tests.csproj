@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+<ItemGroup><ProjectReference Include="../../src/DocQa.Api/DocQa.Api.csproj"/><PackageReference Include="xunit"/><PackageReference Include="xunit.runner.visualstudio"/><PackageReference Include="Microsoft.NET.Test.Sdk"/></ItemGroup></Project>

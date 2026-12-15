@@ -1,0 +1,8 @@
+{"id":17,"question":"What do I need to print in colour?","facts":["copper token"],"sections":["PRINT"],"abstain":false}
+{"id":18,"question":"When are outgoing packages picked up?","facts":["16:40"],"sections":["POST"],"abstain":false}
+{"id":19,"question":"How much does swimming on Sunday cost?","facts":["nine crowns"],"sections":["POOL"],"abstain":false}
+{"id":20,"question":"Where does the choir practise?","facts":["cedar hall"],"sections":["MUSIC"],"abstain":false}
+{"id":21,"question":"Who handles reports of lost cabinet keys?","facts":["archive clerk"],"sections":["KEY"],"abstain":false}
+{"id":22,"question":"How long can I keep a borrowed phone?","facts":["eight days"],"sections":["PHONE"],"abstain":false}
+{"id":23,"question":"What is the size of the swimming pool?","facts":[],"sections":[],"abstain":true}
+{"id":24,"question":"Does the choir offer piano lessons?","facts":[],"sections":[],"abstain":true}
