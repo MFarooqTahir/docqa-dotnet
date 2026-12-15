@@ -1,0 +1,38 @@
+{
+  "temperature": 0,
+  "weights": [
+    {
+      "file": "model.onnx",
+      "Hash": "974FDEFE71FC9889258F569132B35ACAE6278874C8D09DBDF7806D23AD0B4497"
+    },
+    {
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "Hash": "74A4DA8C9FDBCD15BD1F6D01D621410D31C6FC00986F5EB687824E7B93D7A9DB"
+    },
+    {
+      "file": "tokenizer.json",
+      "Hash": "E9F999AC74497843ED9F4303246A8F43D9F100EE8AAB8E133667903F447CEB48"
+    }
+  ],
+  "size": 300,
+  "inputs": [
+    {
+      "File": "handbook.md",
+      "Hash": "6AA937C3FD5902EBDD20D00CF702C8A39B39F605A0EAABC60BE8E4AA5F0F3CBF"
+    },
+    {
+      "File": "dev.jsonl",
+      "Hash": "5A56555650C436496AD37B63F8DF37D8DDABC6BEA73CAD882DB0DBB1348E3250"
+    },
+    {
+      "File": "holdout.jsonl",
+      "Hash": "6FBDB9A5CB4EA13C72DB1D4BD4BE5D285C424FEAED43888B4A4DF58682407413"
+    }
+  ],
+  "overlap": 40,
+  "k": 3,
+  "threshold": 0.83,
+  "promptAssignmentSha256": "8f4d5c36c72c7bc72dd100e29e1b0d82ef4a26654035be4761f41ac9ca9835bf",
+  "outputTokens": 1,
+  "seed": 42
+}

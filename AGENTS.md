@@ -1,0 +1,2 @@
+Use Roslynk open_solution on DocQa.slnx before C# work. Use its solutionId for edits and finish with get_diagnostics. Consult Microsoft Learn before SDK changes.
+Run scripts/check.ps1. Keep inference on loopback, retain locked dependencies, never track weights or credentials. Preserve the original evidence and frozen holdout. Label any repeat exploratory. Keep the demo document separate from evaluation. Ask before publishing.

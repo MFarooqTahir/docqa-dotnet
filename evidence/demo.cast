@@ -1,0 +1,7 @@
+{"title":"DocQA local","width":100,"height":26,"version":2}
+[0.0858044,"o","DocQA | local | local PostgreSQL\r\n"]
+[2.2347131,"o","How long do I have to submit my hotel receipt?\r\nHotel receipts must be submitted within 14 calendar days.\r\nTRAVEL-04 | revision 81E6C880818DA67DB457096ECEE28001339739EA258C97C02C537269C2023F82\r\n"]
+[2.2582862,"o","What is the maximum reimbursable hotel room rate in Tokyo?\r\nInsufficient policy evidence. | 0 citations\r\n"]
+[3.4423268,"o","Revision 2 imported twice | 1 passage each | identical IDs\r\n"]
+[4.5376498,"o","How long do I have to submit my hotel receipt?\r\nHotel receipts must be submitted within 21 calendar days.\r\nTRAVEL-04 | revision 8723981015CB1BBAF6837C101C1DC8E781BBD83302FF97374D058AB418DB7CEC\r\n"]
+[4.5395672,"o","Superseded hits = 0\r\n"]

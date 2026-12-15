@@ -1,0 +1,17 @@
+name: local proof
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 11.0.101
+      - run: pwsh -File scripts/check.ps1
+      - if: always()
+        run: pwsh -File scripts/clean.ps1
